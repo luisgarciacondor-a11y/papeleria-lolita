@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papelería Lolita</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #ff69b4;
+}
+
+.servicios {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.servicio {
+    flex: 1;
+    min-width: 250px;
+    background: #ffe4f0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ff69b4;
+    color: white;
+    margin-top: 20px;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* GRID UBICACION */
+.ubicacion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.mapa iframe {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* ACORDEON */
+.acordeon {
+    cursor: pointer;
+    user-select: none;
+}
+
+.contenido {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .ubicacion-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .mapa iframe {
+        margin: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 Papelería Lolita</h1>
+    <p>Todo para la escuela y oficina</p>
+</header>
+
+<div class="container">
+
+<div class="ubicacion-grid">
+
+    <!-- UBICACION -->
+    <div>
+        <h2>📍 Ubicación</h2>
+        <p>
+            Col. 3 de Mayo<br>
+            Lázaro Cárdenas esquina con Circuito Girasoles
+        </p>
+    </div>
+
+    <!-- MAPA -->
+    <div class="mapa">
+        <h2>🗺️ Cómo llegar</h2>
+        <iframe src="https://www.google.com/maps?q=Lázaro+Cárdenas+Circuito+Girasoles+3+de+Mayo&output=embed"></iframe>
+    </div>
+
+    <!-- TELEFONO -->
+    <div>
+        <h2>📞 Teléfono</h2>
+        <p>5570614390</p>
+        <a class="boton" href="tel:5570614390">Llamar ahora</a>
+    </div>
+
+    <!-- HORARIOS -->
+    <div>
+        <h2>🕒 Horarios</h2>
+        <p>Lunes a Viernes<br>8:00 am - 8:30 pm</p>
+        <p>Domingos<br>4:00 pm - 8:00 pm</p>
+    </div>
+
+</div>
+</div>
+
+<div class="container">
+<h2>🖨️ Servicios</h2>
+
+<div class="servicios">
+
+<div class="servicio">
+<h3 class="acordeon">Fotocopias ▼</h3>
+<div class="contenido">
+<p>✅ Blanco y Negro</p>
+<p>✅ Color</p>
+</div>
+
+<div class="servicio">
+<h3 class="acordeon">Impresiones ▼</h3>
+<div class="contenido">
+<p>✅ Blanco y Negro</p>
+<p>✅ Color</p>
+</div>
+
+<div class="servicio">
+<h3 class="acordeon">Impresión de Documentos ▼</h3>
+<div class="contenido">
+<p>✅ Recibo de Luz</p>
+<p>✅ CURP</p>
+<p>✅ Acta de Nacimiento</p>
+<p>✅ Acta de Matrimonio</p>
+<p>✅ Acta de Defunción</p>
+</div>
+
+<div class="servicio">
+<h3 class="acordeon">Enmicados ▼</h3>
+<div class="contenido">
+<p>✅ Papel contact</p>
+<p>✅ Pliego de mica</p>
+<p>✅ Micas térmicas</p>
+</div>
+
+<!-- ENGARGOLADOS -->
+<div class="servicio">
+<h3 class="acordeon">Engargolados ▼</h3>
+<div class="contenido">
+<p>✅ Engargolado plástico</p>
+<p>✅ Engargolado metálico</p>
+<p>✅ Pastas transparentes</p>
+<p>✅ Pastas de color</p>
+</div>
+</div>
+
+<!-- UTILES -->
+<div class="servicio">
+<h3 class="acordeon">Útiles Escolares ▼</h3>
+<div class="contenido">
+<p>✅ Lápiz</p>
+<p>✅ Goma</p>
+<p>✅ Sacapunta</p>
+<p>✅ Pluma</p>
+<p>✅ Resistol</p>
+<p>✅ Corrector</p>
+<p>✅ Colores</p>
+<p>✅ Plumones</p>
+<p>✅ Plastilina</p>
+<p>✅ Marcatextos</p>
+<p>✅ Tijeras</p>
+<p>✅ Reglas</p>
+<p>✅ Diurex</p>
+<p>✅ Hojas de color</p>
+<p>✅ Cartulinas</p>
+<p>✅ Fomy</p>
+<p>✅ Juegos geométricos</p>
+<p>✅ Compás</p>
+<p>✅ Transportador</p>
+<p>✅ Papel bond</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 Papelería Lolita - Todos los derechos reservados
+</footer>
+
+<script>
+const acordeones = document.querySelectorAll(".acordeon");
+
+acordeones.forEach(acordeon => {
+    acordeon.addEventListener("click", () => {
+        const contenido = acordeon.nextElementSibling;
+
+        if (contenido.style.maxHeight) {
+            contenido.style.maxHeight = null;
+        } else {
+            contenido.style.maxHeight = contenido.scrollHeight + "px";
+        }
+    });
+});
+</script>
+
+</body>
+</html>
